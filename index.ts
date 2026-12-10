@@ -8,7 +8,7 @@ import { generateRandomDates } from "./packages/app-shared/src/generators/date.g
 import { generateCommitMessage } from "./packages/app-shared/src/generators/commit-message.generator";
 import { logger } from "./packages/app-shared/src/utils/logger.js";
 
-const COMMIT_BATCH_SIZE = 5;
+const COMMIT_BATCH_SIZE = 100;
 const RECENT_COMMIT_LIMIT = 1;
 
 const executeCommitBatch = async (): Promise<void> => {
