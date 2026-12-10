@@ -1,6 +1,6 @@
 import moment from "moment";
 
-const DATE_RANGE_DAYS = 250;
+const DATE_RANGE_DAYS = 360;
 
 export const generateRandomDate = (): string => {
   const randomDays = Math.floor(Math.random() * DATE_RANGE_DAYS);
@@ -18,5 +18,5 @@ export const generateRandomDates = (count: number): string[] => {
     throw new Error("Count must be a non-negative integer.");
   }
 
-  return Array.from({ length: count }, () => generateRandomDate()).sort();
+  return Array.from({ length: count }, () => generateRandomDate());
 };
